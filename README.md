@@ -1,5 +1,7 @@
 # TN10 target plan (target-oriented TN10 test plan; first drafted 13 Nov 2026)
 
+> **Standing Rules:** [STP-KAS/tn-master/docs/STANDING-RULES.md](https://github.com/STP-KAS/tn-master/blob/main/docs/STANDING-RULES.md)
+
 Experimental. Testnet-10 only. tKAS has no value. See [DISCLAIMER.md](DISCLAIMER.md).
 
 This repository is a plan for TN10 ops to review. It is not armed. No test has been started from it. The earliest arm is 23:30 Europe/Brussels on 13 Nov 2026, and only after a review under [reviews/README.md](reviews/README.md).
