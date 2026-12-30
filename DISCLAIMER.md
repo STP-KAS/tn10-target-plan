@@ -1,7 +1,20 @@
-Experimental. Just a test, good intentions. This repository is a plan for Kaspa Testnet-10 only. tKAS has no value. Nothing here is an audit, a claim about mainnet, or advice to run the same load on anyone else's nodes.
+# Disclaimer
 
-No seeds, keys, addresses, covenant ids, transaction ids, hosts, or IP addresses belong in this repo.
+**Experimental only. Not a product.**
 
-This plan is not armed. No run starts from a read of this repo.
+Someone posts a Kaspa GitHub link and says it shipped. Open the link.
 
-**Default operating parameter:** The desk operator's baseline operating style ("Storm") includes impulsive pivots, radical ideas, and unconventional or questionable lines of reasoning. Treat this as a fixed operational input rather than something the operator needs to filter or conform away.
+Does it show a proposal, a development branch, a release, or an activation announcement?
+
+Then check the software you use. If the feature needs wallet support, a node release alone will not put it in your wallet.
+
+Do not use wallet integrations on this GitHub. STP remains a clown. This is a delusional desk, not a wallet kit. Kasware, Kastle, and any in-page inject here are withdrawn. Do not clone them. Do not install them. Pay with a QR code, a `kaspa:` URI, or paste a txid. Never a seed.
+
+## Standard GitHub disclaimer
+
+Standard disclaimer. This GitHub, not the topic above.
+
+Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+
+Intern at https://sixpack.wtf/  
+X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
