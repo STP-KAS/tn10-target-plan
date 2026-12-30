@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 # TN10 target plan (target-oriented TN10 test plan; first drafted 13 Nov 2026)
 
 > **Standing Rules:** [STP-KAS/tn-master/docs/STANDING-RULES.md](https://github.com/STP-KAS/tn-master/blob/main/docs/STANDING-RULES.md)
@@ -15,3 +19,12 @@ The note for issue #1 is [findings/PUBLIC-ENDPOINTS.md](findings/PUBLIC-ENDPOINT
 No secrets, hosts, IP addresses, keys, addresses, covenant ids, or transaction ids.
 
 The Grok Build task list is [tasks/README.md](tasks/README.md). The open item is a native Windows tic-tac-toe guest runner, [tasks/BUILD-TASK-ttt-windows.md](tasks/BUILD-TASK-ttt-windows.md). Those files are not an arming.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
